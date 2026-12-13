@@ -1,0 +1,886 @@
+{
+  "source": "App Store Connect",
+  "generatedAt": "2026-12-13T12:43:03.145Z",
+  "products": {
+    "yearly": "com.iamsworn.app.plus.annual",
+    "monthly": "com.iamsworn.app.plus.monthly"
+  },
+  "fallback": "GB",
+  "prices": {
+    "AF": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "AO": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "AI": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "AL": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "AE": {
+      "currency": "AED",
+      "yearly": "119.99",
+      "monthly": "19.99"
+    },
+    "AR": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "AM": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "AG": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "AU": {
+      "currency": "AUD",
+      "yearly": "49.99",
+      "monthly": "7.99"
+    },
+    "AT": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "AZ": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BE": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BJ": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BF": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BG": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BH": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BS": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BA": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BY": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BZ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BO": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BR": {
+      "currency": "BRL",
+      "yearly": "199.9",
+      "monthly": "29.9"
+    },
+    "BB": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "BN": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BT": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "BW": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "CA": {
+      "currency": "CAD",
+      "yearly": "39.99",
+      "monthly": "6.99"
+    },
+    "CH": {
+      "currency": "CHF",
+      "yearly": "25.0",
+      "monthly": "4.0"
+    },
+    "CL": {
+      "currency": "CLP",
+      "yearly": "34990",
+      "monthly": "5990"
+    },
+    "CN": {
+      "currency": "CNY",
+      "yearly": "198.0",
+      "monthly": "38.0"
+    },
+    "CI": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "CM": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "CD": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "CG": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "CO": {
+      "currency": "COP",
+      "yearly": "129900.0",
+      "monthly": "24900.0"
+    },
+    "CV": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "CR": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "KY": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "CY": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "CZ": {
+      "currency": "CZK",
+      "yearly": "799.0",
+      "monthly": "129.0"
+    },
+    "DE": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "DM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "DK": {
+      "currency": "DKK",
+      "yearly": "249.0",
+      "monthly": "39.0"
+    },
+    "DO": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "DZ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "EC": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "EG": {
+      "currency": "EGP",
+      "yearly": "1499.99",
+      "monthly": "249.99"
+    },
+    "ES": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "EE": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "FI": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "FJ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "FR": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "FM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "GA": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "GB": {
+      "currency": "GBP",
+      "yearly": "29.99",
+      "monthly": "3.99"
+    },
+    "GE": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "GH": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "GM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "GW": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "GR": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "GD": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "GT": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "GY": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "HK": {
+      "currency": "HKD",
+      "yearly": "228.0",
+      "monthly": "38.0"
+    },
+    "HN": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "HR": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "HU": {
+      "currency": "HUF",
+      "yearly": "12990",
+      "monthly": "1990"
+    },
+    "ID": {
+      "currency": "IDR",
+      "yearly": "599000",
+      "monthly": "99000"
+    },
+    "IN": {
+      "currency": "INR",
+      "yearly": "2999.0",
+      "monthly": "499.0"
+    },
+    "IE": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "IQ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "IS": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "IL": {
+      "currency": "ILS",
+      "yearly": "99.9",
+      "monthly": "14.9"
+    },
+    "IT": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "JM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "JO": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "JP": {
+      "currency": "JPY",
+      "yearly": "5000",
+      "monthly": "800"
+    },
+    "KZ": {
+      "currency": "KZT",
+      "yearly": "17990.0",
+      "monthly": "2990.0"
+    },
+    "KE": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "KG": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "KH": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "KN": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "KR": {
+      "currency": "KRW",
+      "yearly": "49000",
+      "monthly": "7700"
+    },
+    "KW": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LA": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LB": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LR": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LY": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LC": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LK": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "LT": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "LU": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "LV": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "MO": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MA": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "MD": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "MG": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MV": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MX": {
+      "currency": "MXN",
+      "yearly": "599.0",
+      "monthly": "99.0"
+    },
+    "MK": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "ML": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MT": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "MM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "ME": {
+      "currency": "EUR",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MN": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MZ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MR": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MS": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MU": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "MW": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "MY": {
+      "currency": "MYR",
+      "yearly": "129.9",
+      "monthly": "22.9"
+    },
+    "NA": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "NE": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "NG": {
+      "currency": "NGN",
+      "yearly": "49900.0",
+      "monthly": "7900.0"
+    },
+    "NI": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "NL": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "NO": {
+      "currency": "NOK",
+      "yearly": "399.0",
+      "monthly": "59.0"
+    },
+    "NP": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "NR": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "NZ": {
+      "currency": "NZD",
+      "yearly": "49.99",
+      "monthly": "9.99"
+    },
+    "OM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "PK": {
+      "currency": "PKR",
+      "yearly": "7900.0",
+      "monthly": "1300.0"
+    },
+    "PA": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "PE": {
+      "currency": "PEN",
+      "yearly": "129.9",
+      "monthly": "22.9"
+    },
+    "PH": {
+      "currency": "PHP",
+      "yearly": "1990.0",
+      "monthly": "299.0"
+    },
+    "PW": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "PG": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "PL": {
+      "currency": "PLN",
+      "yearly": "129.99",
+      "monthly": "24.99"
+    },
+    "PT": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "PY": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "QA": {
+      "currency": "QAR",
+      "yearly": "99.99",
+      "monthly": "19.99"
+    },
+    "RO": {
+      "currency": "RON",
+      "yearly": "149.99",
+      "monthly": "29.99"
+    },
+    "RU": {
+      "currency": "RUB",
+      "yearly": "2490.0",
+      "monthly": "449.0"
+    },
+    "RW": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "SA": {
+      "currency": "SAR",
+      "yearly": "129.99",
+      "monthly": "19.99"
+    },
+    "SN": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "SG": {
+      "currency": "SGD",
+      "yearly": "39.98",
+      "monthly": "6.98"
+    },
+    "SB": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "SL": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "SV": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "RS": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "ST": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "SR": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "SK": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "SI": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "SE": {
+      "currency": "SEK",
+      "yearly": "399.0",
+      "monthly": "69.0"
+    },
+    "SZ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "SC": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TC": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TD": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TH": {
+      "currency": "THB",
+      "yearly": "999.0",
+      "monthly": "199.0"
+    },
+    "TJ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TM": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TO": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TT": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TN": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "TR": {
+      "currency": "TRY",
+      "yearly": "1499.99",
+      "monthly": "249.99"
+    },
+    "TW": {
+      "currency": "TWD",
+      "yearly": "990",
+      "monthly": "150"
+    },
+    "TZ": {
+      "currency": "TZS",
+      "yearly": "89900.0",
+      "monthly": "14900.0"
+    },
+    "UG": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "UA": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "UY": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "US": {
+      "currency": "USD",
+      "yearly": "39.99",
+      "monthly": "4.99"
+    },
+    "UZ": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "VC": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "VE": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "VG": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "VN": {
+      "currency": "VND",
+      "yearly": "999000",
+      "monthly": "149000"
+    },
+    "VU": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "XK": {
+      "currency": "EUR",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "YE": {
+      "currency": "USD",
+      "yearly": "29.99",
+      "monthly": "4.99"
+    },
+    "ZA": {
+      "currency": "ZAR",
+      "yearly": "599.99",
+      "monthly": "99.99"
+    },
+    "ZM": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    },
+    "ZW": {
+      "currency": "USD",
+      "yearly": "34.99",
+      "monthly": "5.99"
+    }
+  }
+}

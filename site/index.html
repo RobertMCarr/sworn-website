@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sworn — habits stick when someone's watching</title>
+<meta name="description" content="Sworn turns your habits into promises your friends can see. Make a commitment, invite a witness, and show up every day, together.">
+<link rel="canonical" href="https://iamsworn.app/">
+<meta name="theme-color" content="#15110D">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sworn">
+<meta property="og:title" content="Sworn — habits stick when someone's watching">
+<meta property="og:description" content="Sworn turns your habits into promises your friends can see. Make a commitment, invite a witness, and show up every day, together.">
+<meta property="og:url" content="https://iamsworn.app/">
+<meta property="og:image" content="https://iamsworn.app/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#15110D}
+a{color:inherit;text-decoration:none}a:hover{color:#F08251}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}.mono{font-family:'JetBrains Mono',Menlo,monospace}
+@keyframes up{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}@keyframes zoom{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes drift{to{transform:translateY(-150px)}}@keyframes driftb{to{transform:translateY(-60px)}}
+@keyframes fillt{from{background-position:100% 0}to{background-position:0 0}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes ring{from{stroke-dashoffset:440}}
+@keyframes floaty{50%{transform:translateY(-10px)}}@keyframes draw{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.mq{animation:mq 40s linear infinite}.fl{animation:floaty 6s ease-in-out infinite}.in1{animation:rise .9s .1s both}.in2{animation:rise .9s .25s both}.in3{animation:rise .9s .4s both}.in4{animation:rise 1.1s .5s both}
+@supports (animation-timeline:view()){
+.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 26%}.rz{animation:zoom linear both;animation-timeline:view();animation-range:entry 0% cover 32%}
+.prog{animation:grow linear both;animation-timeline:scroll(root)}.px1{animation:drift linear both;animation-timeline:scroll(root);animation-range:0 900px}.px2{animation:driftb linear both;animation-timeline:scroll(root);animation-range:0 900px}
+.fillt{color:transparent;background:linear-gradient(90deg,#F7EEE2 50%,#4A3F35 50%) 100% 0/200% 100%;-webkit-background-clip:text;background-clip:text;animation:fillt linear both;animation-timeline:view();animation-range:cover 18% cover 58%}
+.line{transform-origin:top;animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 55%}}
+.btn{transition:transform .2s ease,background .2s ease}.btn:hover{transform:translateY(-2px)}.card{transition:border-color .3s ease,transform .3s ease}.card:hover{border-color:#4A3F35;transform:translateY(-4px)}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}.pl{transition:transform .25s ease}details[open] .pl{transform:rotate(45deg)}
+@media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)!important}.g3{grid-template-columns:minmax(0,1fr)!important}.g3>*{grid-column:auto!important}.hide-m{display:none!important}.hero-ph{zoom:.86}}
+@media (min-width:901px){.flip>:first-child{order:2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script src="./assets/pricing.js" defer></script>
+</head>
+<body>
+<div id="top" style="--accent: #F08251; background: #15110D; color: #F7EEE2; font-family: Inter, system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(21,17,13,0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #2E271F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px" aria-label="Sworn home">
+<svg width="32" height="32" viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F08251"></stop><stop offset="1" stop-color="#C7994A"></stop></linearGradient></defs><rect width="34" height="34" rx="9.5" fill="url(#lg)"></rect><g transform="translate(7.65 7.65) scale(0.78)"><circle cx="12" cy="12" r="8" stroke="#fff" stroke-width="2.2" fill="none"></circle><path d="M12 8 V12 L15 14" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></g></svg>
+<span class="serif" style="font-size: 26px; letter-spacing: -0.01em">Sworn</span>
+</a>
+<nav class="hide-m" style="display: flex; gap: 32px; font-size: 14px; color: #C9BDAE" aria-label="Main">
+<a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#legal">Legal</a>
+</nav>
+<a class="btn" href="#download" style="background: var(--accent, #F08251); color: #15110D; font-weight: 600; font-size: 14px; padding: 0 18px; height: 44px; display: inline-flex; align-items: center; border-radius: 999px">Get the app</a>
+</div>
+<div class="prog" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--accent, #F08251); transform-origin: left; transform: scaleX(0)"></div>
+</header>
+
+<!-- HERO -->
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 8vw, 104px) clamp(20px, 5vw, 48px) 72px">
+<div class="split" style="display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 48px; align-items: center">
+<div>
+<div class="mono in1" style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 0.14em; color: #C9BDAE; border: 1px solid #3A3128; border-radius: 999px; padding: 8px 14px"><span style="width: 7px; height: 7px; border-radius: 99px; background: var(--accent, #F08251)"></span>ACCOUNTABILITY, BUILT IN</div>
+<h1 class="serif in2" style="font-size: clamp(56px, 8.4vw, 112px); line-height: 0.92; letter-spacing: -0.025em; margin: 28px 0 0">Habits stick when someone's <em style="color: var(--accent, #F08251)">watching.</em></h1>
+<p class="in3" style="font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #C9BDAE; max-width: 520px; margin: 28px 0 0">Sworn turns your habits into promises your friends can see. Make a commitment, invite a witness, and show up every day — together.</p>
+<div id="download" class="in3" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px">
+<a class="btn" href="#download" aria-label="Download Sworn on the App Store" style="display: inline-flex; border-radius: 10px"><img src="./assets/app-store-badge.svg" alt="Download on the App Store" style="display: block; height: 54px; width: auto"></a>
+<a class="btn" href="#download" aria-label="Get Sworn on Google Play" style="display: inline-flex; border-radius: 10px"><img src="./assets/google-play-badge.png" alt="Get it on Google Play" style="display: block; height: 54px; width: auto"></a>
+</div>
+<p class="mono in3" style="font-size: 12px; letter-spacing: 0.06em; color: #9A8D80; margin: 20px 0 0">FREE TO START · WITNESSES &amp; GROUPS ARE ALWAYS FREE</p>
+</div>
+
+<!-- hero phone -->
+<div class="in4" style="position: relative; display: flex; justify-content: center; padding: 20px 0 40px">
+<div style="position: absolute; width: 420px; height: 420px; max-width: 100%; border-radius: 999px; background: radial-gradient(closest-side, rgba(240,130,81,0.22), rgba(240,130,81,0)); top: 80px" aria-hidden="true"></div>
+<div class="px2"><div class="hero-ph" style="position: relative; width: 320px; height: 672px; border-radius: 48px; background: #15110D; border: 10px solid #0A0806; box-shadow: 0 0 0 1px #3A3128, 0 40px 100px rgba(0,0,0,0.6); overflow: hidden; box-sizing: border-box; transform: rotate(-3deg)">
+<img src="./assets/habit-detail.jpg" alt="Sworn habit screen: Morning run, a 14-day streak with every day this week logged" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top">
+</div></div>
+<!-- floating chips -->
+<div class="px1 hide-m" style="position: absolute; left: -24px; top: 150px"><div class="fl" style="background: #1E1914; border: 1px solid #3A3128; border-radius: 16px; padding: 12px 16px; display: flex; align-items: center; gap: 10px; box-shadow: 0 20px 40px rgba(0,0,0,0.45)"><span style="width: 32px; height: 32px; border-radius: 99px; background: #332A30; color: #D9B9CB; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">M</span><div><div style="font-size: 13px; font-weight: 600">Mara is watching</div><div class="mono" style="font-size: 10px; color: #9A8D80">REDEEMED YOUR CODE</div></div></div></div>
+<div class="px1 hide-m" style="position: absolute; right: -16px; top: 420px"><div class="fl" style="animation-delay: -3s; background: #1E1914; border: 1px solid #3A3128; border-radius: 16px; padding: 12px 16px; display: flex; align-items: center; gap: 10px; box-shadow: 0 20px 40px rgba(0,0,0,0.45)"><span style="width: 32px; height: 32px; border-radius: 10px; background: #2A3128; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.9.7 3.1 2.5 3.5 5.2"></path></svg></span><div><div style="font-size: 13px; font-weight: 600">5am Club</div><div class="mono" style="font-size: 10px; color: #9A8D80">3 OF 5 DONE TODAY</div></div></div></div>
+</div>
+</div>
+</section>
+
+<!-- MARQUEE -->
+<div style="border-top: 1px solid #2E271F; border-bottom: 1px solid #2E271F; overflow: hidden; padding: 22px 0" aria-hidden="true">
+<div class="mq" style="display: flex; width: max-content">
+<span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Run before work</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Read 20 pages</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>No phone after 10pm</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Drink 2L of water</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Meditate for 10 minutes</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Spanish practice</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Walk 8k steps</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Journal</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Stretch</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>No sugar</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Run before work</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Read 20 pages</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>No phone after 10pm</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Drink 2L of water</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Meditate for 10 minutes</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Spanish practice</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Walk 8k steps</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Journal</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>Stretch</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span><span class="serif" style="font-size: 30px; white-space: nowrap; padding: 0 28px; display: inline-flex; align-items: center; gap: 56px; color: #C9BDAE"><em>No sugar</em><span style="width: 8px; height: 8px; border-radius: 99px; background: var(--accent, #F08251)"></span></span>
+</div>
+</div>
+
+<!-- STATEMENT -->
+<section style="max-width: 1100px; margin: 0 auto; padding: clamp(96px, 14vw, 180px) clamp(20px, 5vw, 48px)">
+<div class="mono rv" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251); margin-bottom: 28px">WHY SWORN</div>
+<p class="serif" style="font-size: clamp(36px, 5.2vw, 68px); line-height: 1.08; letter-spacing: -0.015em; margin: 0"><span class="fillt">A promise you make only to yourself is easy to break quietly. Sworn makes it a promise to someone else — and that changes everything.</span></p>
+</section>
+
+<!-- SCROLLY: three relationships -->
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) 80px">
+<div class="rv" style="text-align: center; max-width: 720px; margin: 0 auto 32px">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)">HOW IT WORKS</div>
+<h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Every habit has someone in its corner.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: clamp(72px, 9vw, 120px); margin-top: 72px">
+<div class="split" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center">
+<div class="rv">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: #F08251">01 · I SWEAR</div>
+<h3 class="serif" style="font-size: clamp(34px, 4vw, 52px); line-height: 1.02; margin: 14px 0 0; letter-spacing: -0.015em">Make it a promise, not a to-do.</h3>
+<p style="font-size: 18px; line-height: 1.6; color: #C9BDAE; margin: 18px 0 0; max-width: 460px">Every habit you add is something you've sworn to do. Tap to log it, watch your streak climb, and see your week fill its ring.</p>
+</div>
+<div class="rz" style="position: relative; display: flex; justify-content: center">
+<div style="position: absolute; width: 440px; height: 440px; max-width: 100%; top: 90px; border-radius: 999px; background: radial-gradient(closest-side, rgba(240,130,81,0.20), rgba(0,0,0,0))" aria-hidden="true"></div>
+<div style="position: relative; width: 300px; height: 629px; border-radius: 46px; background: #15110D; border: 10px solid #0A0806; box-shadow: 0 0 0 1px #3A3128, 0 40px 100px rgba(0,0,0,0.55); overflow: hidden; box-sizing: border-box"><img src="./assets/i-swear.jpg" alt="Sworn I Swear screen: four habits with streaks, witnesses and today’s progress" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+</div>
+</div>
+<div class="split flip" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center">
+<div class="rv">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: #8B9D7E">02 · WE SWEAR</div>
+<h3 class="serif" style="font-size: clamp(34px, 4vw, 52px); line-height: 1.02; margin: 14px 0 0; letter-spacing: -0.015em">Do it together. See it live.</h3>
+<p style="font-size: 18px; line-height: 1.6; color: #C9BDAE; margin: 18px 0 0; max-width: 460px">Up to 10 people swear to the same habit. Everyone logs for themselves, everyone sees who's done it today the moment it happens, and the week's standings keep it friendly.</p>
+</div>
+<div class="rz" style="position: relative; display: flex; justify-content: center">
+<div style="position: absolute; width: 440px; height: 440px; max-width: 100%; top: 90px; border-radius: 999px; background: radial-gradient(closest-side, rgba(139,157,126,0.20), rgba(0,0,0,0))" aria-hidden="true"></div>
+<div style="position: relative; width: 300px; height: 629px; border-radius: 46px; background: #15110D; border: 10px solid #0A0806; box-shadow: 0 0 0 1px #3A3128, 0 40px 100px rgba(0,0,0,0.55); overflow: hidden; box-sizing: border-box"><img src="./assets/we-swear.jpg" alt="Sworn We Swear group screen: 5am Club, 3 of 5 done today, with 7-day standings" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+</div>
+</div>
+<div class="split" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center">
+<div class="rv">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: #B99AAB">03 · I HOLD</div>
+<h3 class="serif" style="font-size: clamp(34px, 4vw, 52px); line-height: 1.02; margin: 14px 0 0; letter-spacing: -0.015em">Be the friend who keeps them honest.</h3>
+<p style="font-size: 18px; line-height: 1.6; color: #C9BDAE; margin: 18px 0 0; max-width: 460px">Witness someone else's habit. You get a read-only view of how they're doing, and you can choose to be told the moment they complete it.</p>
+</div>
+<div class="rz" style="position: relative; display: flex; justify-content: center">
+<div style="position: absolute; width: 440px; height: 440px; max-width: 100%; top: 90px; border-radius: 999px; background: radial-gradient(closest-side, rgba(185,154,171,0.20), rgba(0,0,0,0))" aria-hidden="true"></div>
+<div style="position: relative; width: 300px; height: 629px; border-radius: 46px; background: #15110D; border: 10px solid #0A0806; box-shadow: 0 0 0 1px #3A3128, 0 40px 100px rgba(0,0,0,0.55); overflow: hidden; box-sizing: border-box"><img src="./assets/i-hold.jpg" alt="Sworn I Hold screen: three friends’ habits you witness, with streaks and today’s status" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+</div>
+</div>
+<div class="split flip" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center">
+<div class="rv">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: #C7994A">04 · INVITE A WITNESS</div>
+<h3 class="serif" style="font-size: clamp(34px, 4vw, 52px); line-height: 1.02; margin: 14px 0 0; letter-spacing: -0.015em">One code makes it real.</h3>
+<p style="font-size: 18px; line-height: 1.6; color: #C9BDAE; margin: 18px 0 0; max-width: 460px">Send an invite or share your code. It lasts 24 hours, and the moment a friend redeems it your habit goes from private to sworn — read-only for them, no edits, no judgment.</p>
+</div>
+<div class="rz" style="position: relative; display: flex; justify-content: center">
+<div style="position: absolute; width: 440px; height: 440px; max-width: 100%; top: 90px; border-radius: 999px; background: radial-gradient(closest-side, rgba(199,153,74,0.20), rgba(0,0,0,0))" aria-hidden="true"></div>
+<div style="position: relative; width: 300px; height: 629px; border-radius: 46px; background: #15110D; border: 10px solid #0A0806; box-shadow: 0 0 0 1px #3A3128, 0 40px 100px rgba(0,0,0,0.55); overflow: hidden; box-sizing: border-box"><img src="./assets/invite.jpg" alt="Sworn Invite a witness screen with a shareable code" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top"></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FEATURES BENTO -->
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
+<div class="rv" style="max-width: 720px">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)">FEATURES</div>
+<h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Small daily wins, made visible.</h2>
+</div>
+<div class="g3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 48px">
+
+<div class="card rv" style="grid-column: span 2; background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="max-width: 340px"><h3 class="serif" style="font-size: 36px; line-height: 1.05; margin: 0">Streaks that mean something</h3><p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Daily or a few times a week — every habit shows today's state, your streak and a 7-day ring. Your witnesses see the same thing you do.</p></div>
+<div class="rz" style="display: flex; gap: 20px">
+<div style="text-align: center"><div style="position: relative; width: 84px; height: 84px"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="34" stroke="#2E271F" stroke-width="8" fill="none"></circle><circle cx="42" cy="42" r="34" stroke="#F08251" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="29.9" transform="rotate(-90 42 42)"></circle></svg><div class="serif" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 24px">86%</div></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">RUN</div></div><div style="text-align: center"><div style="position: relative; width: 84px; height: 84px"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="34" stroke="#2E271F" stroke-width="8" fill="none"></circle><circle cx="42" cy="42" r="34" stroke="#8B9D7E" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="91.8" transform="rotate(-90 42 42)"></circle></svg><div class="serif" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 24px">57%</div></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">READ</div></div><div style="text-align: center"><div style="position: relative; width: 84px; height: 84px"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="34" stroke="#2E271F" stroke-width="8" fill="none"></circle><circle cx="42" cy="42" r="34" stroke="#8FA9C4" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="0.0" transform="rotate(-90 42 42)"></circle></svg><div class="serif" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 24px">100%</div></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">WATER</div></div>
+</div>
+</div>
+
+<div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px">
+<div style="display: flex"><span style="width: 40px; height: 40px; border-radius: 99px; background: #3A241A; color: #F08251; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; border: 3px solid #1E1914; margin-right: -10px">Y</span><span style="width: 40px; height: 40px; border-radius: 99px; background: #2A3128; color: #A9BC9B; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; border: 3px solid #1E1914; margin-right: -10px">A</span><span style="width: 40px; height: 40px; border-radius: 99px; background: #332A30; color: #D9B9CB; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; border: 3px solid #1E1914; margin-right: -10px">M</span><span style="width: 40px; height: 40px; border-radius: 99px; background: #3A3022; color: #E2C07F; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; border: 3px solid #1E1914; margin-right: -10px">J</span><span style="width: 40px; height: 40px; border-radius: 99px; background: #24303C; color: #A9C0D8; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; border: 3px solid #1E1914; margin-right: -10px">L</span></div>
+<h3 class="serif" style="font-size: 32px; line-height: 1.05; margin: 24px 0 0">Live group check-ins</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">See who has done it today the second they log. No group chat required.</p>
+</div>
+
+<div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px">
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; max-width: 220px"><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #4A2D20"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #2E271F"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #4A2D20"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #2E271F"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #8A4C30"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #F08251"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #1A1511"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #1A1511"></span><span style="aspect-ratio: 1; border-radius: 5px; background: #1A1511"></span></div>
+<h3 class="serif" style="font-size: 32px; line-height: 1.05; margin: 24px 0 0">Your month at a glance</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">The Timeline shows every habit and group by week or by month.</p>
+</div>
+
+<div class="card rv" style="grid-column: span 2; background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="max-width: 340px"><h3 class="serif" style="font-size: 36px; line-height: 1.05; margin: 0">Three themes. Pick your mood.</h3><p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Electric Neon, low-light Leather for evenings, or warm-cream Quartz for daytime. Switch any time from the Me tab.</p></div>
+<div class="rz" style="display: flex; gap: 14px">
+<div style="text-align: center"><div style="width: 92px; height: 150px; border-radius: 20px; background: #07070A; border: 1px solid #3A3128; padding: 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 7px"><span style="height: 8px; width: 60%; border-radius: 9px; background: #F2FFE8"></span><span style="height: 38px; border-radius: 9px; background: #16161F; border: 2px solid #C6FF3D"></span><span style="height: 38px; border-radius: 9px; background: #16161F"></span><span style="height: 14px; border-radius: 6px; background: #C6FF3D"></span></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">NEON</div></div><div style="text-align: center"><div style="width: 92px; height: 150px; border-radius: 20px; background: #15110D; border: 1px solid #3A3128; padding: 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 7px"><span style="height: 8px; width: 60%; border-radius: 9px; background: #F7EEE2"></span><span style="height: 38px; border-radius: 9px; background: #1E1914; border: 2px solid #F08251"></span><span style="height: 38px; border-radius: 9px; background: #1E1914"></span><span style="height: 14px; border-radius: 6px; background: #F08251"></span></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">LEATHER</div></div><div style="text-align: center"><div style="width: 92px; height: 150px; border-radius: 20px; background: #FFF8F1; border: 1px solid #3A3128; padding: 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 7px"><span style="height: 8px; width: 60%; border-radius: 9px; background: #1A1410"></span><span style="height: 38px; border-radius: 9px; background: #FFFFFF; border: 2px solid #E66A3C"></span><span style="height: 38px; border-radius: 9px; background: #FFFFFF"></span><span style="height: 14px; border-radius: 6px; background: #E66A3C"></span></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">QUARTZ</div></div>
+</div>
+</div>
+
+<div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #3A3022; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C7994A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg></span>
+<h3 class="serif" style="font-size: 30px; line-height: 1.05; margin: 22px 0 0">Reminders that nudge</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Set a reminder time for each habit, and shared reminders for your groups.</p>
+</div>
+<div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #2A3128; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+<h3 class="serif" style="font-size: 30px; line-height: 1.05; margin: 22px 0 0">Private until you say so</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Nothing is shared until a witness redeems your code. Report and block are always one tap away.</p>
+</div>
+<div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #24303C; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8FA9C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"></path></svg></span>
+<h3 class="serif" style="font-size: 30px; line-height: 1.05; margin: 22px 0 0">Sign in your way</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Continue with Apple, Google, or your email. Your habits follow you to a new phone.</p>
+</div>
+</div>
+</section>
+
+<!-- THREE STEPS -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
+<div class="split" style="display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 64px">
+<div class="rv"><div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)">GET STARTED</div><h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Sworn in under a minute.</h2></div>
+<div style="position: relative; padding-left: 40px">
+<div class="line" style="position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px; background: var(--accent, #F08251)"></div>
+<div class="rv" style="position: relative; padding-bottom: 48px"><span style="position: absolute; left: -40px; top: 2px; width: 24px; height: 24px; border-radius: 99px; background: #15110D; border: 2px solid var(--accent, #F08251)"></span><div class="mono" style="font-size: 12px; color: #9A8D80">STEP 01</div><h3 class="serif" style="font-size: 36px; margin: 6px 0 0; line-height: 1.05">Swear it.</h3><p style="font-size: 17px; line-height: 1.6; color: #C9BDAE; margin: 10px 0 0">Name the habit, choose how often, pick a colour and an icon.</p></div>
+<div class="rv" style="position: relative; padding-bottom: 48px"><span style="position: absolute; left: -40px; top: 2px; width: 24px; height: 24px; border-radius: 99px; background: #15110D; border: 2px solid var(--accent, #F08251)"></span><div class="mono" style="font-size: 12px; color: #9A8D80">STEP 02</div><h3 class="serif" style="font-size: 36px; margin: 6px 0 0; line-height: 1.05">Get a witness.</h3><p style="font-size: 17px; line-height: 1.6; color: #C9BDAE; margin: 10px 0 0">Send your code to a friend, or start a group and invite up to nine others.</p></div>
+<div class="rv" style="position: relative"><span style="position: absolute; left: -40px; top: 2px; width: 24px; height: 24px; border-radius: 99px; background: var(--accent, #F08251)"></span><div class="mono" style="font-size: 12px; color: #9A8D80">STEP 03</div><h3 class="serif" style="font-size: 36px; margin: 6px 0 0; line-height: 1.05">Show up.</h3><p style="font-size: 17px; line-height: 1.6; color: #C9BDAE; margin: 10px 0 0">Log it each day. Your witnesses see it, your streak grows, and skipping gets a lot harder.</p></div>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
+<div class="rv" style="text-align: center; max-width: 720px; margin: 0 auto">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)">PRICING</div>
+<h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Free to start. Social is always free.</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #C9BDAE; margin: 18px auto 0; max-width: 560px">Witnessing friends and joining groups never sit behind a paywall. Sworn Plus is for people who want to track more.</p>
+</div>
+<div class="split" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 920px; margin: 48px auto 0">
+<div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 36px">
+<div class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: #9A8D80">FREE</div>
+<div style="display: flex; align-items: baseline; gap: 8px; margin-top: 12px"><span class="serif" style="font-size: 64px; line-height: 1"><span data-price="priceFree">£0</span></span><span style="color: #9A8D80; font-size: 15px">forever</span></div>
+<ul style="list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-direction: column; gap: 14px; font-size: 16px; color: #C9BDAE">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>3 personal habits</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>1 group you own, plus any you join</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Witness as many friends as you like</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>45 days of history</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>1 reminder per habit</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B9D7E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Streaks, rings and the Timeline</li>
+</ul>
+</div>
+<div class="card rv" style="background: #251F1A; border: 2px solid var(--accent, #F08251); border-radius: 28px; padding: 36px; position: relative">
+<div style="display: flex; justify-content: space-between; align-items: center"><span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: var(--accent, #F08251)">SWORN PLUS</span><span class="mono" style="font-size: 10px; letter-spacing: 0.1em; background: var(--accent, #F08251); color: #15110D; border-radius: 99px; padding: 5px 10px; font-weight: 500">BEST VALUE</span></div>
+<div style="display: flex; align-items: baseline; gap: 8px; margin-top: 12px"><span class="serif" style="font-size: 64px; line-height: 1"><span data-price="priceYear">£29.99</span></span><span style="color: #9A8D80; font-size: 15px">/ year</span></div>
+<div style="font-size: 14px; color: #9A8D80; margin-top: 6px">or <span data-price="priceMonth">£3.99</span> / month · <span data-price="priceNote">UK prices</span></div>
+<ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-direction: column; gap: 14px; font-size: 16px; color: #F7EEE2">
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Unlimited habits and groups</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Your full history, forever</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Multiple reminders per habit</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Extra colours and icons</li><li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l5 5L20 7"></path></svg>Supporter badge on your profile</li>
+</ul>
+<p style="font-size: 14px; line-height: 1.55; color: #C9BDAE; margin: 24px 0 0; padding-top: 20px; border-top: 1px solid #3A3128">Invite friends: when someone you refer subscribes, you earn a free month of Plus.</p>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="max-width: 860px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
+<h2 class="serif rv" style="font-size: clamp(40px, 5.4vw, 64px); line-height: 1; letter-spacing: -0.02em; margin: 0 0 32px">Questions, answered.</h2>
+<details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">Is Sworn really free?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Yes. The free plan covers 3 personal habits, 1 group you own, any groups you join, and 45 days of history. Witnessing friends and group features are never behind a paywall.</p>
+</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">What can my witnesses see?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">A read-only view of the habits you have shared with them: whether you logged today, your streak and your recent history. They cannot change anything.</p>
+</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">Can I keep a habit private?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Yes. A habit stays private until someone redeems its witness code. You can track privately and invite a witness whenever you are ready.</p>
+</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">How big can a group be?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Up to 10 people can swear to the same group habit. Everyone logs for themselves and sees each other’s progress live.</p>
+</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">How do I cancel Sworn Plus?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Subscriptions are handled by Apple and Google. Cancel any time in your App Store or Google Play subscription settings, at least 24 hours before your renewal date.</p>
+</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">How do I delete my account?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Open the Me tab and choose Delete account. Your account and its data are removed. You can also email support@iamsworn.app.</p>
+</details>
+<div style="border-top: 1px solid #2E271F"></div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 48px) 120px">
+<div class="rz" style="background: #F08251; background: var(--accent, #F08251); color: #15110D; border-radius: 40px; padding: clamp(48px, 7vw, 96px) clamp(24px, 6vw, 80px); text-align: center; position: relative; overflow: hidden">
+<svg width="520" height="520" viewBox="0 0 160 160" style="position: absolute; right: -140px; top: -160px; opacity: 0.16" aria-hidden="true"><circle cx="80" cy="80" r="70" stroke="#15110D" stroke-width="10" fill="none"></circle><circle cx="80" cy="80" r="46" stroke="#15110D" stroke-width="10" fill="none"></circle></svg>
+<h2 class="serif" style="font-size: clamp(48px, 7vw, 96px); line-height: 0.95; letter-spacing: -0.025em; margin: 0; position: relative">Say it. Swear it.<br>Do it.</h2>
+<p style="font-size: 19px; line-height: 1.55; margin: 22px auto 0; max-width: 480px; position: relative; color: #2A1D14">Pick one habit. Invite one friend. See how different tomorrow feels.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; margin-top: 36px; position: relative">
+<a class="btn" href="#download" aria-label="Download Sworn on the App Store" style="display: inline-flex; border-radius: 10px"><img src="./assets/app-store-badge.svg" alt="Download on the App Store" style="display: block; height: 58px; width: auto"></a>
+<a class="btn" href="#download" aria-label="Get Sworn on Google Play" style="display: inline-flex; border-radius: 10px"><img src="./assets/google-play-badge.png" alt="Get it on Google Play" style="display: block; height: 58px; width: auto"></a>
+</div>
+</div>
+</section>
+
+<!-- LEGAL -->
+<section id="legal" style="border-top: 1px solid #2E271F; background: #110E0B">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px) 48px">
+<div class="split" style="display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr); gap: 48px">
+<div>
+<div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: #9A8D80">LEGAL &amp; SUPPORT</div>
+<h2 class="serif" style="font-size: 44px; line-height: 1.02; margin: 14px 0 0">The fine print, in plain English.</h2>
+<p style="font-size: 14px; line-height: 1.6; color: #9A8D80; margin: 16px 0 0">These are summaries. The full Terms of Use and Privacy Policy are the documents that apply.</p>
+</div>
+<div class="g3" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 40px; font-size: 15px; line-height: 1.65; color: #C9BDAE">
+<div id="terms"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Terms of Use</h3><p style="margin: 0">By creating an account you agree to the Sworn Terms of Use. Be kind to the people you share with, don't post anything unlawful or abusive, and keep your login to yourself. Accounts that break the rules may be suspended.</p><a href="./terms/" style="display: inline-block; margin-top: 10px; color: #F08251; font-weight: 500">Read the full Terms →</a></div>
+<div id="privacy"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Privacy</h3><p style="margin: 0">Sworn keeps only what it needs to work: your account details, the habits, groups and check-ins you create, and your device's push token. Trusted providers help run the service — Supabase (database and hosting), RevenueCat (subscriptions), PostHog EU (product analytics) and Sentry (crash reports).</p><a href="./privacy/" style="display: inline-block; margin-top: 10px; color: #F08251; font-weight: 500">Read the Privacy Policy →</a></div>
+<div id="subscriptions"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Subscriptions</h3><p style="margin: 0"><span data-price="priceLegal">Sworn Plus is £29.99 a year or £3.99 a month in the UK (prices vary by region).</span> Payment is charged to your Apple ID or Google Play account when you confirm. It renews automatically unless you cancel at least 24 hours before the period ends. Manage or cancel any time in your App Store or Google Play account settings.</p></div>
+<div id="delete-account"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Delete your account</h3><p style="margin: 0">In the app, open the Me tab and choose Delete account. Your account and the data tied to it are removed. Can't get into the app? Email support from the address on your account and I'll do it for you.</p></div>
+<div id="safety"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Safety</h3><p style="margin: 0">You can report or block anyone you share a habit or group with. Every report is read by a person, and blocked people can no longer see or interact with you.</p></div>
+<div id="support"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Support</h3><p style="margin: 0">Questions, bugs or data requests. Sworn is made by one person, and I read every message.</p><a href="mailto:support@iamsworn.app" style="display: inline-block; margin-top: 10px; color: #F08251; font-weight: 500">support@iamsworn.app</a></div>
+</div>
+</div>
+</div>
+<footer style="max-width: 1200px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 48px) 40px; border-top: 1px solid #2E271F; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; font-size: 13px; color: #9A8D80">
+<div style="display: flex; align-items: center; gap: 10px"><svg width="24" height="24" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9.5" fill="url(#lg)"></rect><g transform="translate(7.65 7.65) scale(0.78)"><circle cx="12" cy="12" r="8" stroke="#fff" stroke-width="2.2" fill="none"></circle><path d="M12 8 V12 L15 14" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></g></svg><span>© 2026 Robert Carr, trading as Sworn · Made in the UK by an independent developer</span></div>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px" aria-label="Legal"><a href="./terms/">Terms</a><a href="./privacy/">Privacy</a><a href="#subscriptions">Subscriptions</a><a href="#delete-account">Delete account</a><a href="mailto:support@iamsworn.app">Contact</a></nav>
+</footer>
+</section>
+</div>
+</body>
+</html>

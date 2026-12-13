@@ -1,0 +1,55 @@
+# iamsworn.app
+
+The website for [Sworn](https://iamsworn.app), the habit app where friends keep you honest: a
+landing page, Terms of Use and Privacy Policy. Plain static files, no build step.
+`.github/workflows/pages.yml` publishes `site/` to GitHub Pages whenever it changes on `main`.
+
+| Path | What |
+| --- | --- |
+| `site/index.html` | Landing page |
+| `site/terms/index.html` | Terms of Use (`/terms`) |
+| `site/privacy/index.html` | Privacy Policy (`/privacy`) |
+| `site/prices.json` | Sworn Plus prices per country, from App Store Connect |
+| `site/assets/pricing.js` | Swaps the UK prices for the visitor's country (preview with `?country=US`) |
+| `site/assets/` | Screenshots, store badges, icons, share image (`og.jpg`, 1200×630) |
+
+The Terms and Privacy Policy describe how the app behaves. Keep them in step with it.
+
+## One-time setup
+
+1. Repository Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+2. Run the **Website** workflow (Actions → Website → Run workflow), or push a change under `site/`.
+3. Custom domain: Settings → Pages → Custom domain → `iamsworn.app`, then at your DNS provider add
+   `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   (and `AAAA` → `2606:50c0:8000::153`, `…8001::153`, `…8002::153`, `…8003::153`) plus a `CNAME`
+   `www` → `robertmcarr.github.io`. Tick **Enforce HTTPS** once the certificate is issued.
+   Verify the domain under your account's Settings → Pages first so nobody else can claim it.
+
+Until the custom domain is set, the site lives at `https://robertmcarr.github.io/sworn-website/`.
+Every link and asset is relative, so it works there too (only the 404 page's "Back" link assumes
+the root).
+
+## Before launch
+
+- Store links: the badges and "Get the app" still point at `#download`. Replace them in
+  `site/index.html` with `https://apps.apple.com/app/id<numeric app id>` and
+  `https://play.google.com/store/apps/details?id=com.iamsworn.app`.
+- Privacy Policy placeholders: `[ICO registration number]` and `[email provider]`.
+
+## Updating prices
+
+`site/prices.json` is written by `scripts/store-prices` in the (private) app repository, which
+reads every country's price from App Store Connect. With this repository cloned next to it, the
+script writes here by default:
+
+```bash
+node scripts/store-prices/store-prices.mjs
+```
+
+Then commit `site/prices.json` here and the workflow republishes the site.
+
+## Preview locally
+
+```bash
+python3 -m http.server 8080 -d site
+```
