@@ -36,11 +36,17 @@ a{color:inherit;text-decoration:none}a:hover{color:#F08251}
 .line{transform-origin:top;animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 55%}}
 .btn{transition:transform .2s ease,background .2s ease}.btn:hover{transform:translateY(-2px)}.card{transition:border-color .3s ease,transform .3s ease}.card:hover{border-color:#4A3F35;transform:translateY(-4px)}
 details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}.pl{transition:transform .25s ease}details[open] .pl{transform:rotate(45deg)}
+.notify{box-sizing:border-box;display:inline-flex;align-items:center;gap:12px;padding:0 18px 0 14px;border-radius:10px;border:1px solid #4A3F35;background:#15110D;color:#F7EEE2;cursor:pointer;text-align:left}.notify small{display:block;font-size:10px;letter-spacing:.12em;color:#C9BDAE}.notify b{display:block;font-size:16px;font-weight:600;line-height:1.25}
+.interest{max-width:480px;margin:20px 0 0}.interest[hidden],.interest [hidden]{display:none}.interest label{display:block;font-size:16px;font-weight:600;margin:0 0 10px}.interest p{font-size:14px;line-height:1.5;color:#C9BDAE;margin:10px 0 0}.interest p a{text-decoration:underline}
+.ai-row{display:flex;flex-wrap:wrap;gap:10px}.ai-row input{flex:1 1 220px;min-width:0;box-sizing:border-box;height:48px;padding:0 14px;border-radius:10px;border:1px solid #7A6C5E;background:#1E1914;color:#F7EEE2;font:400 16px Inter,system-ui,sans-serif}.ai-row input::placeholder{color:#9A8D80}
+.ai-row button{height:48px;padding:0 20px;border:0;border-radius:10px;background:#F08251;color:#15110D;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}.ai-row button:disabled{opacity:.6;cursor:default}.ai-hp{position:absolute;left:-9999px}
+.interest .ai-status{font-size:16px;color:#F7EEE2}.interest .ai-status:empty{margin:0}.interest .ai-status.bad{color:#FFB08A}.notify:focus-visible,.interest :focus-visible{outline:2px solid #F08251;outline-offset:2px}
 @media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)!important}.g3{grid-template-columns:minmax(0,1fr)!important}.g3>*{grid-column:auto!important}.hide-m{display:none!important}.hero-ph{zoom:.86}}
 @media (min-width:901px){.flip>:first-child{order:2}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script src="./assets/pricing.js" defer></script>
+<script src="./assets/interest.js" defer></script>
 </head>
 <body>
 <div id="top" style="--accent: #F08251; background: #15110D; color: #F7EEE2; font-family: Inter, system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased">
@@ -69,8 +75,17 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <p class="in3" style="font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #C9BDAE; max-width: 520px; margin: 28px 0 0">Sworn turns your habits into promises your friends can see. Make a commitment, invite a witness, and show up every day — together.</p>
 <div id="download" class="in3" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px">
 <a class="btn" href="https://apps.apple.com/app/id6764109475" aria-label="Download Sworn on the App Store" style="display: inline-flex; border-radius: 10px"><img src="./assets/app-store-badge.svg" alt="Download on the App Store" style="display: block; height: 54px; width: auto"></a>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.iamsworn.app" aria-label="Get Sworn on Google Play" style="display: inline-flex; border-radius: 10px"><img src="./assets/google-play-badge.png" alt="Get it on Google Play" style="display: block; height: 54px; width: auto"></a>
+<a class="btn notify" data-interest="hero" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
 </div>
+<form id="android-interest" class="interest" hidden>
+<div class="ai-fields">
+<label for="ai-email">Get an email when Sworn is on Google Play.</label>
+<div class="ai-row"><input id="ai-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Notify me</button></div>
+<div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+<p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
+</div>
+<p role="status" class="ai-status"></p>
+</form>
 <p class="mono in3" style="font-size: 12px; letter-spacing: 0.06em; color: #9A8D80; margin: 20px 0 0">FREE TO START · WITNESSES &amp; GROUPS ARE ALWAYS FREE</p>
 </div>
 
@@ -279,7 +294,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <p style="font-size: 19px; line-height: 1.55; margin: 22px auto 0; max-width: 480px; position: relative; color: #2A1D14">Pick one habit. Invite one friend. See how different tomorrow feels.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; margin-top: 36px; position: relative">
 <a class="btn" href="#download" aria-label="Download Sworn on the App Store" style="display: inline-flex; border-radius: 10px"><img src="./assets/app-store-badge.svg" alt="Download on the App Store" style="display: block; height: 58px; width: auto"></a>
-<a class="btn" href="#download" aria-label="Get Sworn on Google Play" style="display: inline-flex; border-radius: 10px"><img src="./assets/google-play-badge.png" alt="Get it on Google Play" style="display: block; height: 58px; width: auto"></a>
+<a class="btn notify" data-interest="cta" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
 </div>
 </div>
 </section>

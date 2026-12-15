@@ -11,6 +11,7 @@ landing page, Terms of Use and Privacy Policy. Plain static files, no build step
 | `site/privacy/index.html` | Privacy Policy (`/privacy`) |
 | `site/prices.json` | Sworn Plus prices per country, from App Store Connect |
 | `site/assets/pricing.js` | Swaps the UK prices for the visitor's country (preview with `?country=US`) |
+| `site/assets/interest.js` | The Android "get notified" form |
 | `site/assets/` | Screenshots, store badges, icons, share image (`og.jpg`, 1200×630) |
 
 The Terms and Privacy Policy describe how the app behaves. Keep them in step with it.
@@ -31,9 +32,12 @@ the root).
 
 ## Before launch
 
-- Store links: the badges and "Get the app" still point at `#download`. Replace them in
-  `site/index.html` with `https://apps.apple.com/app/id<numeric app id>` and
-  `https://play.google.com/store/apps/details?id=com.iamsworn.app`.
+- Android: until the Google Play listing is live, the Play badges are "Android: get notified"
+  buttons that open an email form (`site/assets/interest.js`). It posts to a Supabase function
+  that emails the support mailbox. At launch, restore the badges (`site/assets/google-play-badge.png`
+  linking to `https://play.google.com/store/apps/details?id=com.iamsworn.app`), remove the form and
+  script, and take "Android waiting list" out of the Privacy Policy once the list is emailed and
+  deleted.
 - Privacy Policy placeholders: `[ICO registration number]` and `[email provider]`.
 
 ## Updating prices

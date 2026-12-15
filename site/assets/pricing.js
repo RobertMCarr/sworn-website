@@ -21,6 +21,7 @@
     }
     return null;
   }
+  window.swornCountry = country; // also used by interest.js
 
   function texts(prices) {
     var code = country();
