@@ -1,6 +1,6 @@
 # iamsworn.app
 
-The website for [Sworn](https://iamsworn.app), the habit app where friends keep you honest: a
+The website for [Sworn](https://iamsworn.app), the habit app where friends have your back: a
 landing page, Terms of Use and Privacy Policy. Plain static files, no build step.
 `.github/workflows/pages.yml` publishes `site/` to GitHub Pages whenever it changes on `main`.
 
@@ -9,6 +9,8 @@ landing page, Terms of Use and Privacy Policy. Plain static files, no build step
 | `site/index.html` | Landing page |
 | `site/terms/index.html` | Terms of Use (`/terms`) |
 | `site/privacy/index.html` | Privacy Policy (`/privacy`) |
+| `site/404.html` | Not-found page, and the landing page for invite links (`/join/…`, `/watch/…`, `/r/…`) opened without the app |
+| `site/.well-known/` | Lets iOS and Android open invite links in the app. Keep `upload-pages-artifact` at v3: later versions drop dot folders |
 | `site/prices.json` | Sworn Plus prices per country, from App Store Connect |
 | `site/assets/pricing.js` | Swaps the UK prices for the visitor's country (preview with `?country=US`) |
 | `site/assets/interest.js` | The Android "get notified" form |

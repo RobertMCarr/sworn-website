@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2P25PA527R.com.iamsworn.app"],
+        "components": [{ "/": "/join/*" }, { "/": "/watch/*" }, { "/": "/r/*" }]
+      }
+    ]
+  }
+}
