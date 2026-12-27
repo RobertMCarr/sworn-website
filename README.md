@@ -14,7 +14,7 @@ landing page, Terms of Use and Privacy Policy. Plain static files, no build step
 | `site/prices.json` | Sworn Plus prices per country, from App Store Connect |
 | `site/assets/pricing.js` | Swaps the UK prices for the visitor's country (preview with `?country=US`) |
 | `site/assets/interest.js` | The iPhone and Android "get notified" form (used when the waiting-list switch is off) |
-| `site/assets/waitlist.js` | The single "Join the waiting list" form (switch on) |
+| `site/assets/waitlist.js` | The "Join the waiting list" forms (switch on) |
 | `site/assets/` | Screenshots, store badges, icons, share image (`og.jpg`, 1200×630) |
 
 The Terms and Privacy Policy describe how the app behaves. Keep them in step with it.
@@ -35,8 +35,8 @@ the root).
 
 ## Waiting-list switch
 
-`<html ... class="waitlist">` in `site/index.html` shows the temporary pre-launch page: one "Join
-the waiting list" button, a launch date, "when it launches" wording, and pricing and the account
+`<html ... class="waitlist">` in `site/index.html` shows the temporary pre-launch page: email boxes
+with a "Join the waiting list" button at the top and bottom, a launch date, "when it launches" wording, and pricing and the account
 questions below the sign-up. Delete `class="waitlist"` to get the original page back. To preview
 either without editing, add `?waitlist=on` or `?waitlist=off`.
 

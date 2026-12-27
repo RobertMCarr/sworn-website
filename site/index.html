@@ -31,6 +31,11 @@ html.waitlist .live-only,html:not(.waitlist) .wl-only{display:none!important}
 .wl-label{font-size:11px;letter-spacing:.14em;color:#C9BDAE}.wl-icons{display:flex;align-items:center;gap:14px}.wl-center .wl-icons{background:#15110D;color:#F7EEE2;border-radius:999px;padding:10px 20px}
 .wl-join{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 28px;border-radius:10px;font-size:17px;font-weight:600;cursor:pointer;background:#F08251;color:#15110D}.wl-join:hover{color:#15110D}
 .wl-dark,.wl-dark:hover{background:#15110D;color:#F7EEE2}.wl-join:focus-visible{outline:2px solid #F08251;outline-offset:2px}.wl-dark:focus-visible{outline-color:#15110D}
+.wl-cta .interest{width:100%;margin:0}.wl-center .interest{margin:0 auto}.wl-center .ai-row,.wl-center .wl-phones{justify-content:center}
+.wl-center .interest p,.wl-center .interest .ai-status{color:#2A1D14}.wl-center .ai-row button{background:#15110D;color:#F7EEE2}.wl-center .interest .ai-status.bad{color:#5A1500;font-weight:600}.wl-center .interest :focus-visible{outline-color:#15110D}
+.wl-phones button{flex:none}.wl-center .wl-phones{gap:8px}.wl-center .wl-phones button{padding:0 16px}.wl-center .wl-phones button[aria-pressed="true"]{background:#F7EEE2;color:#15110D;border-color:#15110D}
+@media (max-width:520px){.wl-cta .ai-row input{flex-basis:100%;flex-grow:0}.wl-cta .ai-row button{width:100%}}
+@media (max-width:900px){html.waitlist #top>section:first-of-type{padding-top:28px!important}html.waitlist h1{margin-top:20px!important}html.waitlist h1+p{margin-top:16px!important}html.waitlist h1~p.in3:not(.wl-only):not(.mono){margin-top:14px!important}html.waitlist #download{margin-top:22px!important}}
 .wl-phones{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.wl-phones button{height:44px;padding:0 20px;border-radius:10px;border:1px solid #7A6C5E;background:#1E1914;color:#F7EEE2;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}.wl-phones button:disabled{opacity:.6;cursor:default}.wl-phones button[aria-pressed="true"]{border-color:#F08251;background:#3A241A;opacity:1}
 body{margin:0;background:#15110D}
 a{color:inherit;text-decoration:none}a:hover{color:#F08251}
@@ -56,9 +61,10 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 @media (min-width:901px){.flip>:first-child{order:2}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<noscript><style>.wl-form{display:none}</style></noscript>
 <script src="./assets/pricing.js" defer></script>
 <script src="./assets/interest.js?v=3" defer></script>
-<script src="./assets/waitlist.js?v=1" defer></script>
+<script src="./assets/waitlist.js?v=2" defer></script>
 </head>
 <body>
 <div id="top" style="--accent: #F08251; background: #15110D; color: #F7EEE2; font-family: Inter, system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased">
@@ -73,7 +79,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <nav class="hide-m" style="display: flex; gap: 32px; font-size: 14px; color: #C9BDAE" aria-label="Main">
 <a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#legal">Legal</a>
 </nav>
-<a class="btn" href="#download" style="background: var(--accent, #F08251); color: #15110D; font-weight: 600; font-size: 14px; padding: 0 18px; height: 44px; display: inline-flex; align-items: center; border-radius: 999px"><span class="live-only">Get the app</span><span class="wl-only">Join the waiting list</span></a>
+<a class="btn" data-wl-header href="#download" style="background: var(--accent, #F08251); color: #15110D; font-weight: 600; font-size: 14px; padding: 0 18px; height: 44px; display: inline-flex; align-items: center; border-radius: 999px"><span class="live-only">Get the app</span><span class="wl-only">Join the waiting list</span></a>
 </div>
 <div class="prog" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--accent, #F08251); transform-origin: left; transform: scaleX(0)"></div>
 </header>
@@ -90,7 +96,21 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="wl-only wl-cta">
 <span class="mono wl-label">COMING SOON</span>
 <span class="wl-icons" role="img" aria-label="For iPhone and Android"><svg class="wl-apple" width="23" height="28" viewBox="9.8 8.5 18.1 22.2" fill="currentColor" aria-hidden="true"><path d="M24.76888,20.30068a4.94881,4.94881,0,0,1,2.35656-4.15206,5.06566,5.06566,0,0,0-3.99116-2.15768c-1.67924-.17626-3.30719,1.00483-4.1629,1.00483-.87227,0-2.18977-.98733-3.6085-.95814a5.31529,5.31529,0,0,0-4.47292,2.72787c-1.934,3.34842-.49141,8.26947,1.3612,10.97608.9269,1.32535,2.01018,2.8058,3.42763,2.7533,1.38706-.05753,1.9051-.88448,3.5794-.88448,1.65876,0,2.14479.88448,3.591.8511,1.48838-.02416,2.42613-1.33124,3.32051-2.66914a10.962,10.962,0,0,0,1.51842-3.09251A4.78205,4.78205,0,0,1,24.76888,20.30068Z"></path><path d="M22.03725,12.21089a4.87248,4.87248,0,0,0,1.11452-3.49062,4.95746,4.95746,0,0,0-3.20758,1.65961,4.63634,4.63634,0,0,0-1.14371,3.36139A4.09905,4.09905,0,0,0,22.03725,12.21089Z"></path></svg><svg width="24" height="26" viewBox="24 0 464 512" aria-hidden="true"><path fill="#00D2FF" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z"></path><path fill="#00E676" d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z"></path><path fill="#FFCE00" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"></path><path fill="#FF3A44" d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z"></path></svg></span>
-<a class="btn wl-join" data-waitlist="hero" href="mailto:support%2Bwaitlist-interest@iamsworn.app?subject=SWORN-INTEREST%20any&amp;body=Please%20email%20me%20when%20Sworn%20launches." style="height: 56px">Join the waiting list</a>
+<noscript><a class="btn wl-join" href="mailto:support%2Bwaitlist-interest@iamsworn.app?subject=SWORN-INTEREST%20any&amp;body=Please%20email%20me%20when%20Sworn%20launches." style="height: 56px">Join the waiting list</a></noscript>
+<form class="interest wl-form" method="post" data-waitlist="hero">
+<div class="ai-fields">
+<label for="wl-email-hero">Leave your email and we'll tell you the moment Sworn is live.</label>
+<div class="ai-row"><input id="wl-email-hero" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Join the waiting list</button></div>
+<div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+<p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
+</div>
+<p role="status" class="ai-status"></p>
+<div data-phone hidden>
+<p id="wl-phone-hero">Which phone do you use? (Optional)</p>
+<div class="wl-phones" role="group" aria-labelledby="wl-phone-hero"><button type="button" value="ios" aria-pressed="false">iPhone</button><button type="button" value="android" aria-pressed="false">Android</button><button type="button" value="both" aria-pressed="false">Both</button></div>
+<p role="status" data-phone-note></p>
+</div>
+</form>
 </div>
 <a class="btn notify live-only" data-platform="ios" data-interest="hero" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
 <a class="btn notify live-only" data-platform="android" data-interest="hero" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
@@ -103,20 +123,6 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
 </div>
 <p role="status" class="ai-status"></p>
-</form>
-<form id="waitlist" class="interest wl-only" hidden>
-<div class="ai-fields">
-<label for="wl-email">Leave your email and we'll tell you the moment Sworn is live.</label>
-<div class="ai-row"><input id="wl-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Join the waiting list</button></div>
-<div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
-<p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
-</div>
-<p role="status" class="ai-status"></p>
-<div data-phone hidden>
-<p id="wl-phone">Which phone do you use? (Optional)</p>
-<div class="wl-phones" role="group" aria-labelledby="wl-phone"><button type="button" value="ios" aria-pressed="false">iPhone</button><button type="button" value="android" aria-pressed="false">Android</button><button type="button" value="both" aria-pressed="false">Both</button></div>
-<p role="status" data-phone-note></p>
-</div>
 </form>
 <p class="mono in3" style="font-size: 12px; letter-spacing: 0.06em; color: #9A8D80; margin: 20px 0 0">FREE TO START · WITNESSES &amp; GROUPS ARE ALWAYS FREE</p>
 </div>
@@ -328,7 +334,21 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="wl-only wl-cta wl-center">
 <span class="mono wl-label" style="color: #2A1D14">COMING SOON</span>
 <span class="wl-icons" role="img" aria-label="For iPhone and Android"><svg class="wl-apple" width="23" height="28" viewBox="9.8 8.5 18.1 22.2" fill="currentColor" aria-hidden="true"><path d="M24.76888,20.30068a4.94881,4.94881,0,0,1,2.35656-4.15206,5.06566,5.06566,0,0,0-3.99116-2.15768c-1.67924-.17626-3.30719,1.00483-4.1629,1.00483-.87227,0-2.18977-.98733-3.6085-.95814a5.31529,5.31529,0,0,0-4.47292,2.72787c-1.934,3.34842-.49141,8.26947,1.3612,10.97608.9269,1.32535,2.01018,2.8058,3.42763,2.7533,1.38706-.05753,1.9051-.88448,3.5794-.88448,1.65876,0,2.14479.88448,3.591.8511,1.48838-.02416,2.42613-1.33124,3.32051-2.66914a10.962,10.962,0,0,0,1.51842-3.09251A4.78205,4.78205,0,0,1,24.76888,20.30068Z"></path><path d="M22.03725,12.21089a4.87248,4.87248,0,0,0,1.11452-3.49062,4.95746,4.95746,0,0,0-3.20758,1.65961,4.63634,4.63634,0,0,0-1.14371,3.36139A4.09905,4.09905,0,0,0,22.03725,12.21089Z"></path></svg><svg width="24" height="26" viewBox="24 0 464 512" aria-hidden="true"><path fill="#00D2FF" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z"></path><path fill="#00E676" d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1z"></path><path fill="#FFCE00" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"></path><path fill="#FF3A44" d="M104.6 499l280.8-161.2-60.1-60.1L104.6 499z"></path></svg></span>
-<a class="btn wl-join wl-dark" data-waitlist="cta" href="mailto:support%2Bwaitlist-interest@iamsworn.app?subject=SWORN-INTEREST%20any&amp;body=Please%20email%20me%20when%20Sworn%20launches." style="height: 58px">Join the waiting list</a>
+<noscript><a class="btn wl-join wl-dark" href="mailto:support%2Bwaitlist-interest@iamsworn.app?subject=SWORN-INTEREST%20any&amp;body=Please%20email%20me%20when%20Sworn%20launches." style="height: 56px">Join the waiting list</a></noscript>
+<form class="interest wl-form" method="post" data-waitlist="cta">
+<div class="ai-fields">
+<label for="wl-email-cta">Leave your email and we'll tell you the moment Sworn is live.</label>
+<div class="ai-row"><input id="wl-email-cta" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Join the waiting list</button></div>
+<div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+<p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
+</div>
+<p role="status" class="ai-status"></p>
+<div data-phone hidden>
+<p id="wl-phone-cta">Which phone do you use? (Optional)</p>
+<div class="wl-phones" role="group" aria-labelledby="wl-phone-cta"><button type="button" value="ios" aria-pressed="false">iPhone</button><button type="button" value="android" aria-pressed="false">Android</button><button type="button" value="both" aria-pressed="false">Both</button></div>
+<p role="status" data-phone-note></p>
+</div>
+</form>
 </div>
 <a class="btn notify live-only" data-platform="ios" data-interest="cta" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
 <a class="btn notify live-only" data-platform="android" data-interest="cta" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
