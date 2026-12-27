@@ -13,6 +13,8 @@
 
   var form = document.getElementById('interest');
   var buttons = [].slice.call(document.querySelectorAll('[data-interest]'));
+  // Waiting-list mode hides these buttons; waitlist.js handles its own.
+  if (document.documentElement.classList.contains('waitlist')) return;
   if (!form || !buttons.length || !window.fetch) return;
   var fields = form.querySelector('.ai-fields');
   var email = form.elements.email;

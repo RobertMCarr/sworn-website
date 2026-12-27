@@ -1,5 +1,7 @@
 <!doctype html>
-<html lang="en-GB">
+<!-- WAITING-LIST SWITCH: class="waitlist" shows the pre-launch wording. Delete the class to
+     get the original page back. Preview either with ?waitlist=on or ?waitlist=off. See README.md. -->
+<html lang="en-GB" class="waitlist">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -20,7 +22,16 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function (m) { if (m) document.documentElement.classList.toggle('waitlist', m[1] === 'on'); })(/[?&]waitlist=(on|off)\b/.exec(location.search));
+</script>
 <style>
+html.waitlist .live-only,html:not(.waitlist) .wl-only{display:none!important}
+.wl-cta{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.wl-center{align-items:center}
+.wl-label{font-size:11px;letter-spacing:.14em;color:#C9BDAE}.wl-icons{display:flex;align-items:center;gap:14px}
+.wl-join{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 28px;border-radius:10px;font-size:17px;font-weight:600;cursor:pointer;background:#F08251;color:#15110D}.wl-join:hover{color:#15110D}
+.wl-dark,.wl-dark:hover{background:#15110D;color:#F7EEE2}.wl-join:focus-visible{outline:2px solid #F08251;outline-offset:2px}.wl-dark:focus-visible{outline-color:#15110D}
+.wl-phones{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.wl-phones button{height:44px;padding:0 20px;border-radius:10px;border:1px solid #7A6C5E;background:#1E1914;color:#F7EEE2;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}.wl-phones button:disabled{opacity:.6;cursor:default}.wl-phones button[aria-pressed="true"]{border-color:#F08251;background:#3A241A;opacity:1}
 body{margin:0;background:#15110D}
 a{color:inherit;text-decoration:none}a:hover{color:#F08251}
 .serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}.mono{font-family:'JetBrains Mono',Menlo,monospace}
@@ -46,7 +57,8 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script src="./assets/pricing.js" defer></script>
-<script src="./assets/interest.js?v=2" defer></script>
+<script src="./assets/interest.js?v=3" defer></script>
+<script src="./assets/waitlist.js?v=1" defer></script>
 </head>
 <body>
 <div id="top" style="--accent: #F08251; background: #15110D; color: #F7EEE2; font-family: Inter, system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased">
@@ -61,7 +73,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <nav class="hide-m" style="display: flex; gap: 32px; font-size: 14px; color: #C9BDAE" aria-label="Main">
 <a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#legal">Legal</a>
 </nav>
-<a class="btn" href="#download" style="background: var(--accent, #F08251); color: #15110D; font-weight: 600; font-size: 14px; padding: 0 18px; height: 44px; display: inline-flex; align-items: center; border-radius: 999px">Get the app</a>
+<a class="btn" href="#download" style="background: var(--accent, #F08251); color: #15110D; font-weight: 600; font-size: 14px; padding: 0 18px; height: 44px; display: inline-flex; align-items: center; border-radius: 999px"><span class="live-only">Get the app</span><span class="wl-only">Join the waiting list</span></a>
 </div>
 <div class="prog" style="position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--accent, #F08251); transform-origin: left; transform: scaleX(0)"></div>
 </header>
@@ -72,10 +84,16 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div>
 <div class="mono in1" style="display: inline-flex; align-items: center; gap: 8px; font-size: 12px; letter-spacing: 0.14em; color: #C9BDAE; border: 1px solid #3A3128; border-radius: 999px; padding: 8px 14px"><span style="width: 7px; height: 7px; border-radius: 99px; background: var(--accent, #F08251)"></span>ACCOUNTABILITY, BUILT IN</div>
 <h1 class="serif in2" style="font-size: clamp(56px, 8.4vw, 112px); line-height: 0.92; letter-spacing: -0.025em; margin: 28px 0 0">Habits stick when someone's <em style="color: var(--accent, #F08251)">in your corner.</em></h1>
+<p class="wl-only in3" style="font-size: clamp(17px, 1.5vw, 19px); font-weight: 600; line-height: 1.5; max-width: 520px; margin: 24px 0 0">Launching January 2027 — join the waiting list and we'll email you the day it's live.</p>
 <p class="in3" style="font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #C9BDAE; max-width: 520px; margin: 28px 0 0">Sworn turns your habits into promises your friends can see. Make a commitment, invite a witness, and show up every day — together.</p>
 <div id="download" class="in3" style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px">
-<a class="btn notify" data-platform="ios" data-interest="hero" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
-<a class="btn notify" data-platform="android" data-interest="hero" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
+<div class="wl-only wl-cta">
+<span class="mono wl-label">COMING SOON</span>
+<span class="wl-icons" role="img" aria-label="For iPhone and Android"><svg width="26" height="28" viewBox="11.5 7.2 17 20.5" fill="currentColor" aria-hidden="true"><path d="M24.76888,20.30068a4.94881,4.94881,0,0,1,2.35656-4.15206,5.06566,5.06566,0,0,0-3.99116-2.15768c-1.67924-.17626-3.30719,1.00483-4.1629,1.00483-.87227,0-2.18977-.98733-3.6085-.95814a5.31529,5.31529,0,0,0-4.47292,2.72787c-1.934,3.34842-.49141,8.26947,1.3612,10.97608.9269,1.32535,2.01018,2.8058,3.42763,2.7533,1.38706-.05753,1.9051-.88448,3.5794-.88448,1.65876,0,2.14479.88448,3.591.8511,1.48838-.02416,2.42613-1.33124,3.32051-2.66914a10.962,10.962,0,0,0,1.51842-3.09251A4.78205,4.78205,0,0,1,24.76888,20.30068Z"></path><path d="M22.03725,12.21089a4.87248,4.87248,0,0,0,1.11452-3.49062,4.95746,4.95746,0,0,0-3.20758,1.65961,4.63634,4.63634,0,0,0-1.14371,3.36139A4.09905,4.09905,0,0,0,22.03725,12.21089Z"></path></svg><svg width="25" height="27" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.7 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.2 11.3 2.6 2.6-11.8 6.7 9.2-9.3Zm3.7-3.3 2.9 1.6c.8.5.8 1.7 0 2.2l-2.9 1.6-2.9-2.7 2.9-2.7ZM5.6 1.6l11.800 6.7-2.6 2.6-9.200-9.3Z"></path></svg></span>
+<a class="btn wl-join" data-waitlist="hero" href="mailto:support%2Bwaitlist-interest@iamsworn.app?subject=SWORN-INTEREST%20any&amp;body=Please%20email%20me%20when%20Sworn%20launches." style="height: 56px">Join the waiting list</a>
+</div>
+<a class="btn notify live-only" data-platform="ios" data-interest="hero" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
+<a class="btn notify live-only" data-platform="android" data-interest="hero" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
 </div>
 <form id="interest" class="interest" hidden>
 <div class="ai-fields">
@@ -85,6 +103,20 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
 </div>
 <p role="status" class="ai-status"></p>
+</form>
+<form id="waitlist" class="interest wl-only" hidden>
+<div class="ai-fields">
+<label for="wl-email">Leave your email and we'll tell you the moment Sworn is live.</label>
+<div class="ai-row"><input id="wl-email" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Join the waiting list</button></div>
+<div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+<p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
+</div>
+<p role="status" class="ai-status"></p>
+<div data-phone hidden>
+<p id="wl-phone">Which phone do you use? (Optional)</p>
+<div class="wl-phones" role="group" aria-labelledby="wl-phone"><button type="button" value="ios" aria-pressed="false">iPhone</button><button type="button" value="android" aria-pressed="false">Android</button><button type="button" value="both" aria-pressed="false">Both</button></div>
+<p role="status" data-phone-note></p>
+</div>
 </form>
 <p class="mono in3" style="font-size: 12px; letter-spacing: 0.06em; color: #9A8D80; margin: 20px 0 0">FREE TO START · WITNESSES &amp; GROUPS ARE ALWAYS FREE</p>
 </div>
@@ -197,7 +229,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 
 <div class="card rv" style="grid-column: span 2; background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
-<div style="max-width: 340px"><h3 class="serif" style="font-size: 36px; line-height: 1.05; margin: 0">Three themes. Pick your mood.</h3><p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Electric Neon, low-light Leather for evenings, or warm-cream Quartz for daytime. Switch any time from the Me tab.</p></div>
+<div style="max-width: 340px"><h3 class="serif" style="font-size: 36px; line-height: 1.05; margin: 0">Three themes. Pick your mood.</h3><p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Electric Neon, low-light Leather for evenings, or warm-cream Quartz for daytime. <span class="live-only">Switch any time from the Me tab.</span><span class="wl-only">Once you're in the app, switch any time from the Me tab.</span></p></div>
 <div class="rz" style="display: flex; gap: 14px">
 <div style="text-align: center"><div style="width: 92px; height: 150px; border-radius: 20px; background: #07070A; border: 1px solid #3A3128; padding: 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 7px"><span style="height: 8px; width: 60%; border-radius: 9px; background: #F2FFE8"></span><span style="height: 38px; border-radius: 9px; background: #16161F; border: 2px solid #C6FF3D"></span><span style="height: 38px; border-radius: 9px; background: #16161F"></span><span style="height: 14px; border-radius: 6px; background: #C6FF3D"></span></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">NEON</div></div><div style="text-align: center"><div style="width: 92px; height: 150px; border-radius: 20px; background: #15110D; border: 1px solid #3A3128; padding: 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 7px"><span style="height: 8px; width: 60%; border-radius: 9px; background: #F7EEE2"></span><span style="height: 38px; border-radius: 9px; background: #1E1914; border: 2px solid #F08251"></span><span style="height: 38px; border-radius: 9px; background: #1E1914"></span><span style="height: 14px; border-radius: 6px; background: #F08251"></span></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">LEATHER</div></div><div style="text-align: center"><div style="width: 92px; height: 150px; border-radius: 20px; background: #FFF8F1; border: 1px solid #3A3128; padding: 12px 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 7px"><span style="height: 8px; width: 60%; border-radius: 9px; background: #1A1410"></span><span style="height: 38px; border-radius: 9px; background: #FFFFFF; border: 2px solid #E66A3C"></span><span style="height: 38px; border-radius: 9px; background: #FFFFFF"></span><span style="height: 14px; border-radius: 6px; background: #E66A3C"></span></div><div class="mono" style="font-size: 11px; color: #9A8D80; margin-top: 8px">QUARTZ</div></div>
 </div>
@@ -215,8 +247,8 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 <div class="card rv" style="background: #1E1914; border: 1px solid #2E271F; border-radius: 28px; padding: 32px">
 <span style="width: 48px; height: 48px; border-radius: 14px; background: #24303C; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8FA9C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"></path></svg></span>
-<h3 class="serif" style="font-size: 30px; line-height: 1.05; margin: 22px 0 0">Sign in your way</h3>
-<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0">Continue with Apple, Google, or your email. Your habits follow you to a new phone.</p>
+<h3 class="serif" style="font-size: 30px; line-height: 1.05; margin: 22px 0 0"><span class="live-only">Sign in your way</span><span class="wl-only">Sign in your way, when it launches</span></h3>
+<p style="font-size: 16px; line-height: 1.6; color: #C9BDAE; margin: 12px 0 0"><span class="live-only">Continue with Apple, Google, or your email.</span><span class="wl-only">Apple, Google, or email.</span> Your habits follow you to a new phone.</p>
 </div>
 </div>
 </section>
@@ -224,7 +256,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <!-- THREE STEPS -->
 <section style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
 <div class="split" style="display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 64px">
-<div class="rv"><div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)">GET STARTED</div><h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Sworn in under a minute.</h2></div>
+<div class="rv"><div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)"><span class="live-only">GET STARTED</span><span class="wl-only">HOW IT WILL WORK</span></div><h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Sworn in under a minute.</h2></div>
 <div style="position: relative; padding-left: 40px">
 <div class="line" style="position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px; background: var(--accent, #F08251)"></div>
 <div class="rv" style="position: relative; padding-bottom: 48px"><span style="position: absolute; left: -40px; top: 2px; width: 24px; height: 24px; border-radius: 99px; background: #15110D; border: 2px solid var(--accent, #F08251)"></span><div class="mono" style="font-size: 12px; color: #9A8D80">STEP 01</div><h3 class="serif" style="font-size: 36px; margin: 6px 0 0; line-height: 1.05">Swear it.</h3><p style="font-size: 17px; line-height: 1.6; color: #C9BDAE; margin: 10px 0 0">Name the habit, choose how often, pick a colour and an icon.</p></div>
@@ -235,7 +267,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </section>
 
 <!-- PRICING -->
-<section id="pricing" style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
+<section id="pricing" data-wl-move style="max-width: 1200px; margin: 0 auto; padding: 80px clamp(20px, 5vw, 48px)">
 <div class="rv" style="text-align: center; max-width: 720px; margin: 0 auto">
 <div class="mono" style="font-size: 12px; letter-spacing: 0.14em; color: var(--accent, #F08251)">PRICING</div>
 <h2 class="serif" style="font-size: clamp(40px, 5.4vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 16px 0 0">Free to start. Social is always free.</h2>
@@ -276,12 +308,12 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
 <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">How big can a group be?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
 <p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Up to 10 people can swear to the same group habit. Everyone logs for themselves and sees each other’s progress live.</p>
-</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+</details><details data-wl-move class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
 <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">How do I cancel Sworn Plus?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
-<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Subscriptions are handled by Apple and Google. Cancel any time in your App Store or Google Play subscription settings, at least 24 hours before your renewal date.</p>
-</details><details class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px"><span class="live-only">Subscriptions are handled by Apple and Google. Cancel any time</span><span class="wl-only">When Sworn launches, subscriptions will be handled by Apple and Google. You can cancel any time</span> in your App Store or Google Play subscription settings, at least 24 hours before your renewal date.</p>
+</details><details data-wl-move class="rv" style="border-top: 1px solid #2E271F; padding: 4px 0">
 <summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; font-size: 19px; font-weight: 500">How do I delete my account?<svg class="pl" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path></svg></summary>
-<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px">Open the Me tab and choose Delete account. Your account and its data are removed. You can also email support@iamsworn.app.</p>
+<p style="font-size: 16px; line-height: 1.65; color: #C9BDAE; margin: 0 0 22px; max-width: 680px"><span class="live-only">Open the Me tab and choose Delete account.</span><span class="wl-only">Once you're in the app, open the Me tab and choose Delete account.</span> Your account and its data are removed. You can also email support@iamsworn.app.</p>
 </details>
 <div style="border-top: 1px solid #2E271F"></div>
 </section>
@@ -291,13 +323,21 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="rz" style="background: #F08251; background: var(--accent, #F08251); color: #15110D; border-radius: 40px; padding: clamp(48px, 7vw, 96px) clamp(24px, 6vw, 80px); text-align: center; position: relative; overflow: hidden">
 <svg width="520" height="520" viewBox="0 0 160 160" style="position: absolute; right: -140px; top: -160px; opacity: 0.16" aria-hidden="true"><circle cx="80" cy="80" r="70" stroke="#15110D" stroke-width="10" fill="none"></circle><circle cx="80" cy="80" r="46" stroke="#15110D" stroke-width="10" fill="none"></circle></svg>
 <h2 class="serif" style="font-size: clamp(48px, 7vw, 96px); line-height: 0.95; letter-spacing: -0.025em; margin: 0; position: relative">Say it. Swear it.<br>Do it.</h2>
-<p style="font-size: 19px; line-height: 1.55; margin: 22px auto 0; max-width: 480px; position: relative; color: #2A1D14">Pick one habit. Invite one friend. See how different tomorrow feels.</p>
+<p style="font-size: 19px; line-height: 1.55; margin: 22px auto 0; max-width: 480px; position: relative; color: #2A1D14"><span class="live-only">Pick one habit. Invite one friend.</span><span class="wl-only">When it launches, pick one habit and invite one friend.</span> See how different tomorrow feels.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; margin-top: 36px; position: relative">
-<a class="btn notify" data-platform="ios" data-interest="cta" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
-<a class="btn notify" data-platform="android" data-interest="cta" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
+<div class="wl-only wl-cta wl-center">
+<span class="mono wl-label" style="color: #2A1D14">COMING SOON</span>
+<span class="wl-icons" role="img" aria-label="For iPhone and Android"><svg width="26" height="28" viewBox="11.5 7.2 17 20.5" fill="currentColor" aria-hidden="true"><path d="M24.76888,20.30068a4.94881,4.94881,0,0,1,2.35656-4.15206,5.06566,5.06566,0,0,0-3.99116-2.15768c-1.67924-.17626-3.30719,1.00483-4.1629,1.00483-.87227,0-2.18977-.98733-3.6085-.95814a5.31529,5.31529,0,0,0-4.47292,2.72787c-1.934,3.34842-.49141,8.26947,1.3612,10.97608.9269,1.32535,2.01018,2.8058,3.42763,2.7533,1.38706-.05753,1.9051-.88448,3.5794-.88448,1.65876,0,2.14479.88448,3.591.8511,1.48838-.02416,2.42613-1.33124,3.32051-2.66914a10.962,10.962,0,0,0,1.51842-3.09251A4.78205,4.78205,0,0,1,24.76888,20.30068Z"></path><path d="M22.03725,12.21089a4.87248,4.87248,0,0,0,1.11452-3.49062,4.95746,4.95746,0,0,0-3.20758,1.65961,4.63634,4.63634,0,0,0-1.14371,3.36139A4.09905,4.09905,0,0,0,22.03725,12.21089Z"></path></svg><svg width="25" height="27" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.7 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.2 11.3 2.6 2.6-11.8 6.7 9.2-9.3Zm3.7-3.3 2.9 1.6c.8.5.8 1.7 0 2.2l-2.9 1.6-2.9-2.7 2.9-2.7ZM5.6 1.6l11.800 6.7-2.6 2.6-9.200-9.3Z"></path></svg></span>
+<a class="btn wl-join wl-dark" data-waitlist="cta" href="mailto:support%2Bwaitlist-interest@iamsworn.app?subject=SWORN-INTEREST%20any&amp;body=Please%20email%20me%20when%20Sworn%20launches." style="height: 58px">Join the waiting list</a>
+</div>
+<a class="btn notify live-only" data-platform="ios" data-interest="cta" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
+<a class="btn notify live-only" data-platform="android" data-interest="cta" href="mailto:support%2Bandroid-interest@iamsworn.app?subject=SWORN-INTEREST%20android&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20Google%20Play." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>Android: get notified</b></span></a>
 </div>
 </div>
 </section>
+
+<!-- In waiting-list mode, pricing and the two account questions move to here, below the sign-up. -->
+<section id="wl-later" class="wl-only" style="max-width: 860px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px) 80px"></section>
 
 <!-- LEGAL -->
 <section id="legal" style="border-top: 1px solid #2E271F; background: #110E0B">
@@ -311,9 +351,9 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="g3" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 40px; font-size: 15px; line-height: 1.65; color: #C9BDAE">
 <div id="terms"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Terms of Use</h3><p style="margin: 0">By creating an account you agree to the Sworn Terms of Use. Be kind to the people you share with, don't post anything unlawful or abusive, and keep your login to yourself. Accounts that break the rules may be suspended.</p><a href="./terms/" style="display: inline-block; margin-top: 10px; color: #F08251; font-weight: 500">Read the full Terms →</a></div>
 <div id="privacy"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Privacy</h3><p style="margin: 0">Sworn keeps only what it needs to work: your account details, the habits, groups and check-ins you create, and your device's push token. Trusted providers help run the service — Supabase (database and hosting), RevenueCat (subscriptions), PostHog EU (product analytics) and Sentry (crash reports).</p><a href="./privacy/" style="display: inline-block; margin-top: 10px; color: #F08251; font-weight: 500">Read the Privacy Policy →</a></div>
-<div id="subscriptions"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Subscriptions</h3><p style="margin: 0"><span data-price="priceLegal">Sworn Plus is £29.99 a year or £3.99 a month in the UK (prices vary by region).</span> Payment is charged to your Apple ID or Google Play account when you confirm. It renews automatically unless you cancel at least 24 hours before the period ends. Manage or cancel any time in your App Store or Google Play account settings.</p></div>
-<div id="delete-account"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Delete your account</h3><p style="margin: 0">In the app, open the Me tab and choose Delete account. Your account and the data tied to it are removed. Can't get into the app? Email support from the address on your account and I'll do it for you.</p></div>
-<div id="safety"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Safety</h3><p style="margin: 0">You can report or block anyone you share a habit or group with. Every report is read by a person, and blocked people can no longer see or interact with you.</p></div>
+<div id="subscriptions"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Subscriptions</h3><p style="margin: 0"><span data-price="priceLegal">Sworn Plus is £29.99 a year or £3.99 a month in the UK (prices vary by region).</span> <span class="live-only">Payment is charged to your Apple ID or Google Play account when you confirm.</span><span class="wl-only">When Sworn launches, payment will be charged to your Apple ID or Google Play account when you confirm.</span> It renews automatically unless you cancel at least 24 hours before the period ends. Manage or cancel any time in your App Store or Google Play account settings.</p></div>
+<div id="delete-account"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Delete your account</h3><p style="margin: 0"><span class="live-only">In the app, open the Me tab</span><span class="wl-only">Once you're in the app, open the Me tab</span> and choose Delete account. Your account and the data tied to it are removed. Can't get into the app? Email support from the address on your account and I'll do it for you.</p></div>
+<div id="safety"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Safety</h3><p style="margin: 0"><span class="live-only">You can report or block anyone you share a habit or group with.</span><span class="wl-only">Once you're in the app, you can report or block anyone you share a habit or group with.</span> Every report is read by a person, and blocked people can no longer see or interact with you.</p></div>
 <div id="support"><h3 style="font-size: 16px; font-weight: 600; color: #F7EEE2; margin: 0 0 8px">Support</h3><p style="margin: 0">Questions, bugs or data requests. Sworn is made by one person, and I read every message.</p><a href="mailto:support@iamsworn.app" style="display: inline-block; margin-top: 10px; color: #F08251; font-weight: 500">support@iamsworn.app</a></div>
 </div>
 </div>
@@ -324,5 +364,14 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </footer>
 </section>
 </div>
+<script>
+// Runs before first paint. Moving (not copying) keeps one set of ids and a sensible reading order.
+if (document.documentElement.classList.contains('waitlist')) {
+  var later = document.getElementById('wl-later');
+  later.parentNode.insertBefore(document.getElementById('pricing'), later);
+  [].forEach.call(document.querySelectorAll('details[data-wl-move]'), function (d) { later.appendChild(d); });
+  later.insertAdjacentHTML('beforeend', '<div style="border-top: 1px solid #2E271F"></div>');
+}
+</script>
 </body>
 </html>
