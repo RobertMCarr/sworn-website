@@ -125,8 +125,9 @@
     header.addEventListener('click', function (e) {
       e.preventDefault();
       var form = forms[0];
-      var still = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
-      form.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
+      // Just under the sticky header, not centred: a phone keyboard covers the lower half.
+      // No smooth scroll, which the keyboard opening can cut short.
+      window.scrollBy({ top: form.getBoundingClientRect().top - this.closest('header').offsetHeight - 16, behavior: 'instant' });
       if (!form.querySelector('.ai-fields').hidden) form.elements.email.focus({ preventScroll: true });
     });
   }
