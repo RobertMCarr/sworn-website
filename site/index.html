@@ -31,12 +31,16 @@ html.waitlist .live-only,html:not(.waitlist) .wl-only{display:none!important}
 .wl-label{font-size:11px;letter-spacing:.14em;color:#C9BDAE}.wl-icons{display:flex;align-items:center;gap:14px}.wl-center .wl-icons{background:#15110D;color:#F7EEE2;border-radius:999px;padding:10px 20px}
 .wl-join{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 28px;border-radius:10px;font-size:17px;font-weight:600;cursor:pointer;background:#F08251;color:#15110D}.wl-join:hover{color:#15110D}
 .wl-dark,.wl-dark:hover{background:#15110D;color:#F7EEE2}.wl-join:focus-visible{outline:2px solid #F08251;outline-offset:2px}.wl-dark:focus-visible{outline-color:#15110D}
-.wl-cta .interest{width:100%;margin:0}.wl-center .interest{margin:0 auto}.wl-center .ai-row,.wl-center .wl-phones{justify-content:center}
+.wl-cta .interest{width:100%;margin:0}.wl-center .interest{margin:0 auto}
 .wl-center .interest p,.wl-center .interest .ai-status{color:#2A1D14}.wl-center .ai-row button{background:#15110D;color:#F7EEE2}.wl-center .interest .ai-status.bad{color:#5A1500;font-weight:600}.wl-center .interest :focus-visible{outline-color:#15110D}
-.wl-phones button{flex:none}.wl-center .wl-phones{gap:8px}.wl-center .wl-phones button{padding:0 16px}.wl-center .wl-phones button[aria-pressed="true"]{background:#F7EEE2;color:#15110D;border-color:#15110D}
-@media (max-width:520px){.wl-cta .ai-row input{flex-basis:100%;flex-grow:0}.wl-cta .ai-row button{width:100%}}
+@media (max-width:520px){.wl-cta .ai-row button{width:100%}}
 @media (max-width:900px){html.waitlist #top>section:first-of-type{padding-top:28px!important}html.waitlist h1{margin-top:20px!important}html.waitlist h1+p{margin-top:16px!important}html.waitlist h1~p.in3:not(.wl-only):not(.mono){margin-top:14px!important}html.waitlist #download{margin-top:22px!important}}
-.wl-phones{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.wl-phones button{height:44px;padding:0 20px;border-radius:10px;border:1px solid #7A6C5E;background:#1E1914;color:#F7EEE2;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}.wl-phones button:disabled{opacity:.6;cursor:default}.wl-phones button[aria-pressed="true"]{border-color:#F08251;background:#3A241A;opacity:1}
+.wl-ask{flex:1 0 100%}.interest .wl-ask{margin:2px 0 -2px}.wl-phones{flex:1 0 100%;display:flex;flex-wrap:wrap;gap:8px}
+.wl-phones .wl-choice{position:relative;margin:0}.wl-choice input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.wl-choice span{box-sizing:border-box;display:flex;align-items:center;height:44px;padding:0 20px;border-radius:10px;border:1px solid #7A6C5E;background:#1E1914;color:#F7EEE2;font-size:15px;font-weight:600;pointer-events:none}
+.wl-choice input:checked+span{border-color:#F08251;background:#F08251;color:#15110D}.wl-choice input:focus-visible+span{outline:2px solid #F08251;outline-offset:2px}
+.wl-center .wl-choice input:checked+span{background:#F7EEE2;color:#15110D;border-color:#15110D}.wl-center .wl-choice input:focus-visible+span{outline-color:#15110D}
+.wl-center .ai-row,.wl-center .wl-phones{justify-content:center}.wl-cta .ai-row input[type=email]{flex-basis:100%;flex-grow:0}
 body{margin:0;background:#15110D}
 a{color:inherit;text-decoration:none}a:hover{color:#F08251}
 .serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}.mono{font-family:'JetBrains Mono',Menlo,monospace}
@@ -64,7 +68,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <noscript><style>.wl-form{display:none}</style></noscript>
 <script src="./assets/pricing.js" defer></script>
 <script src="./assets/interest.js?v=3" defer></script>
-<script src="./assets/waitlist.js?v=3" defer></script>
+<script src="./assets/waitlist.js?v=5" defer></script>
 </head>
 <body>
 <div id="top" style="--accent: #F08251; background: #15110D; color: #F7EEE2; font-family: Inter, system-ui, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased">
@@ -100,16 +104,14 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <form class="interest wl-form" method="post" data-waitlist="hero">
 <div class="ai-fields">
 <label for="wl-email-hero">Leave your email and we'll tell you the moment Sworn is live.</label>
-<div class="ai-row"><input id="wl-email-hero" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Join the waiting list</button></div>
+<div class="ai-row"><input id="wl-email-hero" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+<p class="wl-ask" id="wl-phone-hero">Which phone do you use?</p>
+<div class="wl-phones" role="radiogroup" aria-required="true" aria-labelledby="wl-phone-hero"><label class="wl-choice"><input type="radio" name="platform" value="ios" required><span>iPhone</span></label><label class="wl-choice"><input type="radio" name="platform" value="android" required><span>Android</span></label><label class="wl-choice"><input type="radio" name="platform" value="both" required><span>Both</span></label></div>
+<button type="submit" class="btn">Join the waiting list</button></div>
 <div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
 <p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
 </div>
 <p role="status" class="ai-status"></p>
-<div data-phone hidden>
-<p id="wl-phone-hero">Which phone do you use? (Optional)</p>
-<div class="wl-phones" role="group" aria-labelledby="wl-phone-hero"><button type="button" value="ios" aria-pressed="false">iPhone</button><button type="button" value="android" aria-pressed="false">Android</button><button type="button" value="both" aria-pressed="false">Both</button></div>
-<p role="status" data-phone-note></p>
-</div>
 </form>
 </div>
 <a class="btn notify live-only" data-platform="ios" data-interest="hero" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 54px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>
@@ -338,16 +340,14 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <form class="interest wl-form" method="post" data-waitlist="cta">
 <div class="ai-fields">
 <label for="wl-email-cta">Leave your email and we'll tell you the moment Sworn is live.</label>
-<div class="ai-row"><input id="wl-email-cta" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"><button type="submit" class="btn">Join the waiting list</button></div>
+<div class="ai-row"><input id="wl-email-cta" type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+<p class="wl-ask" id="wl-phone-cta">Which phone do you use?</p>
+<div class="wl-phones" role="radiogroup" aria-required="true" aria-labelledby="wl-phone-cta"><label class="wl-choice"><input type="radio" name="platform" value="ios" required><span>iPhone</span></label><label class="wl-choice"><input type="radio" name="platform" value="android" required><span>Android</span></label><label class="wl-choice"><input type="radio" name="platform" value="both" required><span>Both</span></label></div>
+<button type="submit" class="btn">Join the waiting list</button></div>
 <div class="ai-hp" aria-hidden="true"><label>Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
 <p>One email when it launches, nothing else. See the <a href="./privacy/">Privacy Policy</a>.</p>
 </div>
 <p role="status" class="ai-status"></p>
-<div data-phone hidden>
-<p id="wl-phone-cta">Which phone do you use? (Optional)</p>
-<div class="wl-phones" role="group" aria-labelledby="wl-phone-cta"><button type="button" value="ios" aria-pressed="false">iPhone</button><button type="button" value="android" aria-pressed="false">Android</button><button type="button" value="both" aria-pressed="false">Both</button></div>
-<p role="status" data-phone-note></p>
-</div>
 </form>
 </div>
 <a class="btn notify live-only" data-platform="ios" data-interest="cta" href="mailto:support%2Bapple-interest@iamsworn.app?subject=SWORN-INTEREST%20ios&amp;body=Please%20email%20me%20when%20Sworn%20is%20on%20the%20App%20Store." style="height: 58px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F08251" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"></path><path d="M10.2 20a2 2 0 0 0 3.6 0"></path></svg><span><small class="mono">COMING SOON</small><b>iPhone: get notified</b></span></a>

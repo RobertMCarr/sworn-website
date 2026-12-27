@@ -1,5 +1,5 @@
 // The "Join the waiting list" forms (top and bottom of the page), shown while <html> has class="waitlist".
-// Email first; the phone question comes afterwards and is optional. Both post to the
+// Email and phone (iPhone, Android or both, required) go in one post to the
 // register-interest Edge Function, which emails the support mailbox.
 // Without JavaScript each form is replaced by a mailto link.
 (function () {
@@ -51,32 +51,35 @@
     });
   }
 
+  // On a phone or tablet, start with the visitor's own picked; they can still change it.
+  // An iPad says it's a Mac, so it is told apart by its touch screen.
+  var ua = navigator.userAgent;
+  var mine = /Android/i.test(ua) ? 'android'
+    : /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+    : null;
+
   forms.forEach(function (form) {
+    if (mine) form.querySelector('input[name=platform][value=' + mine + ']').checked = true;
     var fields = form.querySelector('.ai-fields');
     var email = form.elements.email;
     var submit = form.querySelector('button[type=submit]');
-    var phone = form.querySelector('[data-phone]');
-    var choices = [].slice.call(phone.querySelectorAll('button'));
-    var note = phone.querySelector('[data-phone-note]');
-
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (submit.disabled) return;
+      var platform = form.elements.platform.value; // required, so the browser has checked it
+      if (submit.disabled || !platform) return;
       submit.disabled = true;
       submit.textContent = 'Sending…';
       say(form, '');
       var address = email.value.trim();
 
-      post(form, address, 'any')
+      post(form, address, platform)
         .then(function (res) {
           if (res.ok) {
             joined = address;
-            // Both forms confirm; only the one used asks about the phone.
             forms.forEach(function (f) {
               f.querySelector('.ai-fields').hidden = true;
-              say(f, confirmation());
+              say(f, confirmation(platform));
             });
-            phone.hidden = false;
             try { localStorage.setItem(KEY, '1'); } catch (err) {}
           } else if (res.status === 400) {
             say(form, 'That doesn’t look like an email address.', true);
@@ -90,28 +93,6 @@
           submit.disabled = false;
           submit.textContent = 'Join the waiting list';
         });
-    });
-
-    function busy(on) {
-      choices.forEach(function (c) { c.disabled = on; });
-    }
-
-    choices.forEach(function (c) {
-      c.addEventListener('click', function () {
-        var platform = c.value;
-        busy(true);
-        note.textContent = '';
-        post(form, joined, platform)
-          .then(function (res) {
-            if (!res.ok) throw new Error(res.status);
-            forms.forEach(function (f) { say(f, confirmation(platform)); });
-            choices.forEach(function (o) { o.setAttribute('aria-pressed', String(o === c)); });
-          })
-          .catch(function () {
-            note.textContent = 'Couldn’t save that, but you’re still on the list.';
-          })
-          .then(function () { busy(false); });
-      });
     });
 
     try {
